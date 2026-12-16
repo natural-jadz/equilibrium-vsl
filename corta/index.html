@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!--
+  Equilibrium · VSL del Dr. José Domínguez · Natural JADZ
+  VERSIÓN CORTA (variante B del test)
+  Flujo: Promesa → Filtro → Video → Testimonios → Compra
+  Sin módulos, sin bonos detallados y sin autoridad: todo eso lo cuenta el video.
+  Configuración (video, link de pago, píxel): assets/js/config.js
+  Documentación: carpeta docs/
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Equilibrium · Clase gratuita del Dr. José Domínguez · Natural JADZ</title>
+<meta name="description" content="Cansancio que no se va, hinchazón que no baja, peso que no se mueve. El Dr. José Domínguez explica el Bloqueo Silencioso en una clase de 10 minutos.">
+<meta name="theme-color" content="#0D3025">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Equilibrium · Clase gratuita del Dr. José Domínguez">
+<meta property="og:description" content="Hay una razón real para el cansancio, la hinchazón y el peso que no se mueve. Se llama Bloqueo Silencioso.">
+<meta property="og:image" content="../assets/img/og-equilibrium.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body data-variant="corta">
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <svg class="leaf-decor leaf-left" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 10 Q 60 70 50 150 Q 60 220 100 290 Q 140 220 150 150 Q 140 70 100 10 Z" fill="#C9A961"/></svg>
+  <svg class="leaf-decor leaf-right" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 10 Q 60 70 50 150 Q 60 220 100 290 Q 140 220 150 150 Q 140 70 100 10 Z" fill="#C9A961"/></svg>
+
+  <div class="container">
+    <div class="brand-mark">
+      <img class="mandala" src="../assets/img/logo-mandala.svg" alt="" width="52" height="52">
+      <div class="brand-text">
+        <span class="brand-name">NATURAL<b>JADZ</b></span>
+        <span class="brand-tagline">Es tiempo de sanar</span>
+      </div>
+    </div>
+
+    <p class="hero-kicker">Clase gratuita del Dr. José Domínguez · 10 minutos</p>
+    <h1>Cansancio que no se va. Hinchazón que no baja. Peso que no se mueve.</h1>
+    <p class="subhead">
+      Hay una razón real para los tres. Se llama <strong>Bloqueo Silencioso</strong>, y el Dr. Domínguez te la explica en 10 minutos.
+    </p>
+    <a href="#video" class="btn">Ver la clase ahora <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ FILTRO ============ -->
+<section class="filter" aria-labelledby="filtro-titulo">
+  <div class="container">
+    <div class="filter-card">
+      <h2 id="filtro-titulo">Antes de darle play, marca lo que te pasa. La clase es para ti si:</h2>
+      <ul class="checklist">
+        <li><button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#061812" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Te levantas cansado aunque hayas dormido 6 u 8 horas</button></li>
+        <li><button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#061812" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Te sientes hinchado en el abdomen aunque ese día comas "sano"</button></li>
+        <li><button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#061812" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Haces dieta, bajas un poco, y en semanas todo regresa</button></li>
+        <li><button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#061812" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ya probaste varias cosas y sientes que tu cuerpo no responde</button></li>
+      </ul>
+      <p class="filter-note" data-check-count><span data-check-note aria-live="polite">Si te identificas con al menos una, dale play al video.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO ============ -->
+<section class="video-section" id="video" aria-labelledby="video-titulo">
+  <div class="container">
+    <h2 id="video-titulo">La clase completa: qué es el Bloqueo Silencioso y cómo desactivarlo</h2>
+    <div class="video-wrapper">
+      <button type="button" class="video-facade" aria-label="Reproducir la clase del Dr. José Domínguez">
+        <span class="play-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="#061812"/></svg></span>
+        <span class="video-caption">Clic para reproducir · Dr. José Domínguez · 10 min</span>
+        <span class="video-pending">Video pendiente: configúralo en assets/js/config.js</span>
+      </button>
+    </div>
+    <p class="video-note">Ponte audífonos o sube el volumen.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============
+  IMPORTANTE: estas tarjetas son ESPACIOS DE EJEMPLO, no testimonios reales.
+  Antes de publicar: reemplaza el texto por testimonios reales con autorización
+  escrita de cada persona, y quita la clase "is-placeholder" y el <span class="placeholder-flag">.
+  Guía de cómo recolectarlos: docs/06-pendientes-antes-de-publicar.md
+-->
+<section class="testimonials" aria-labelledby="testimonios-titulo">
+  <div class="container">
+    <h2 id="testimonios-titulo">Lo que cuentan quienes ya aplicaron el Protocolo Equilibrium</h2>
+    <div class="testimonial-grid">
+      <figure class="testimonial-card is-placeholder">
+        <span class="placeholder-flag">Ejemplo · reemplazar por testimonio real</span>
+        <blockquote class="quote">[Qué le pasaba antes de Equilibrium, en sus palabras: cansancio, hinchazón, dietas que no funcionaban.] [Qué entendió con el programa.] [Qué cambió en su día a día.]</blockquote>
+        <figcaption class="testimonial-author"><strong>[Nombre e inicial del apellido]</strong><span>[Edad] · [Ciudad]</span></figcaption>
+      </figure>
+      <figure class="testimonial-card is-placeholder">
+        <span class="placeholder-flag">Ejemplo · reemplazar por testimonio real</span>
+        <blockquote class="quote">[Qué pilar le sirvió más (Nutrición, Descanso, Movimiento o Energía) y por qué.] [Una frase concreta de lo que aprendió.]</blockquote>
+        <figcaption class="testimonial-author"><strong>[Nombre e inicial del apellido]</strong><span>[Edad] · [Ciudad]</span></figcaption>
+      </figure>
+      <figure class="testimonial-card is-placeholder">
+        <span class="placeholder-flag">Ejemplo · reemplazar por testimonio real</span>
+        <blockquote class="quote">[Por qué dudaba antes de entrar.] [Qué le dio confianza del Dr. Domínguez.] [Cómo se siente hoy.]</blockquote>
+        <figcaption class="testimonial-author"><strong>[Nombre e inicial del apellido]</strong><span>[Edad] · [Ciudad]</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final-cta full" data-reveal aria-labelledby="cta-titulo">
+  <div class="container">
+    <h2 id="cta-titulo">El Bloqueo Silencioso lleva años trabajando en tu contra. Hoy puedes desactivarlo.</h2>
+    <p>Si viste el video, ya sabes qué está pasando dentro de ti. Equilibrium es el siguiente paso: 4 pilares, 28 clases y 3 bonos.</p>
+    <a href="#" class="btn" data-checkout>Acceder a Equilibrium ahora →</a>
+    <p class="cta-note">Pago único de $47 USD · Acceso inmediato · Garantía de 7 días</p>
+  </div>
+</section>
+
+</main>
+
+<!-- Barra fija de compra en celular -->
+<div class="sticky-cta" data-reveal>
+  <span class="sticky-price">Equilibrium + 3 bonos<strong>$47 USD</strong></span>
+  <a href="#" class="btn" data-checkout>Acceder ahora</a>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="brand-mark">
+      <img class="mandala" src="../assets/img/logo-mandala.svg" alt="" width="52" height="52">
+      <div class="brand-text">
+        <span class="brand-name">NATURAL<b>JADZ</b></span>
+        <span class="brand-tagline">Es tiempo de sanar</span>
+      </div>
+    </div>
+    <p>Dr. José Domínguez · Natural JADZ</p>
+    <nav class="legal-links" aria-label="Legal">
+      <!-- Cambia "#" por las URLs reales de las páginas legales -->
+      <a href="#">Términos y condiciones</a>
+      <a href="#">Política de privacidad y tratamiento de datos</a>
+      <a href="#">Política de garantía y reembolso</a>
+    </nav>
+    <p>© 2026 Natural JADZ · Todos los derechos reservados</p>
+    <p class="disclaimer">Los resultados varían según cada persona. Equilibrium es un programa educativo de hábitos y bienestar; no reemplaza el diagnóstico ni el tratamiento médico. Si estás bajo tratamiento por alguna condición, estás en embarazo o lactancia, consulta con tu médico tratante antes de hacer cambios en tu alimentación, ayuno o actividad física.</p>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
